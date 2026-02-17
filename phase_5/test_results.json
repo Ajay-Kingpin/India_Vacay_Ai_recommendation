@@ -1,0 +1,201 @@
+{
+  "test_results": {
+    "phase_1": {
+      "data_files": {
+        "destinations/incredible_india_destinations.json": {
+          "exists": false,
+          "valid": false,
+          "error": "File not found"
+        },
+        "itineraries/sample_itineraries.json": {
+          "exists": false,
+          "valid": false,
+          "error": "File not found"
+        },
+        "safety/safety_guidelines.json": {
+          "exists": false,
+          "valid": false,
+          "error": "File not found"
+        },
+        "budget/budget_guides.json": {
+          "exists": false,
+          "valid": false,
+          "error": "File not found"
+        }
+      },
+      "status": "failed",
+      "summary": "Data files: 0/4 exist and valid"
+    },
+    "phase_2": {
+      "backend_components": {
+        "app/agents/base_agent.py": {
+          "exists": false,
+          "readable": false
+        },
+        "app/agents/orchestrator.py": {
+          "exists": false,
+          "readable": false
+        },
+        "app/agents/intent_classifier.py": {
+          "exists": false,
+          "readable": false
+        },
+        "app/api/main.py": {
+          "exists": false,
+          "readable": false
+        },
+        "app/models/agent_models.py": {
+          "exists": false,
+          "readable": false
+        },
+        "app/models/travel_models.py": {
+          "exists": false,
+          "readable": false
+        }
+      },
+      "mobile_app": {
+        "lib/main.dart": false,
+        "lib/app.dart": false,
+        "pubspec.yaml": false
+      },
+      "requirements": {
+        "exists": false,
+        "readable": false
+      },
+      "status": "failed",
+      "summary": "Backend components: 0/6 exist"
+    },
+    "phase_3": {
+      "advanced_features": {
+        "app/nlp/advanced_intent_classifier.py": {
+          "exists": false,
+          "importable": false
+        },
+        "app/speech/speech_service.py": {
+          "exists": false,
+          "importable": false
+        },
+        "app/multilanguage/translation_service.py": {
+          "exists": false,
+          "importable": false
+        },
+        "app/realtime/data_stream_service.py": {
+          "exists": false,
+          "importable": false
+        },
+        "app/cloud/deployment_service.py": {
+          "exists": false,
+          "importable": false
+        }
+      },
+      "enhanced_mobile": {
+        "lib/voice_service.dart": false,
+        "lib/translation_service.dart": false
+      },
+      "status": "failed",
+      "summary": "Advanced features: 0/5 exist"
+    },
+    "phase_4": {
+      "llm_files": {
+        "app/llm/llm_service.py": {
+          "exists": false,
+          "configurable": false
+        },
+        "app/api/main.py": {
+          "exists": false,
+          "configurable": false
+        },
+        "requirements.txt": {
+          "exists": false,
+          "configurable": false
+        },
+        ".env.example": {
+          "exists": false,
+          "configurable": false
+        }
+      },
+      "llm_health": {
+        "status": "unhealthy",
+        "model": "anthropic/claude-3-haiku",
+        "api_accessible": false,
+        "error": "HTTP 401",
+        "timestamp": "2026-02-17T16:24:43.346872"
+      },
+      "llm_functional": false,
+      "status": "failed",
+      "summary": "LLM components: 0/4 exist, functional: False"
+    },
+    "phase_5": {
+      "frontend": {
+        "index.html": {
+          "exists": false,
+          "serving": true
+        },
+        "style.css": {
+          "exists": false,
+          "serving": true
+        },
+        "script.js": {
+          "exists": false,
+          "serving": true
+        }
+      },
+      "backend": {
+        "app/main_simple.py": {
+          "exists": false,
+          "executable": false
+        },
+        "app/llm_integration.py": {
+          "exists": false,
+          "executable": false
+        },
+        "app/phase_integration.py": {
+          "exists": false,
+          "executable": false
+        },
+        "requirements.txt": {
+          "exists": false,
+          "executable": false
+        }
+      },
+      "tests": {
+        "test_integration.py": {
+          "exists": false,
+          "runnable": false
+        }
+      },
+      "status": "failed",
+      "summary": "Phase 5 components: 0/7 exist"
+    },
+    "cross_phase": {
+      "data_flow": {
+        "phase_1_to_phase_5": false,
+        "destinations_available": false,
+        "itineraries_available": false,
+        "safety_available": false,
+        "budget_available": false
+      },
+      "api_connectivity": {
+        "phase_2_accessible": false,
+        "phase_3_accessible": false,
+        "phase_4_accessible": false,
+        "phase_5_running": true
+      },
+      "llm_integration": {
+        "llm_available": true,
+        "data_integration_ready": false,
+        "context_enhancement": true
+      },
+      "status": "partial",
+      "summary": "Cross-phase integration: 3/3 components working"
+    }
+  },
+  "overall_status": {
+    "status": "failed",
+    "passed_tests": 0,
+    "total_tests": 6,
+    "success_rate": 0.0,
+    "timestamp": "2026-02-17T16:24:43.349806"
+  },
+  "summary": "=== COMPREHENSIVE PHASE INTEGRATION TEST RESULTS ===\nOverall Status: FAILED\nSuccess Rate: 0.0%\nTests Passed: 0/6\n\nPhase-by-Phase Results:\n  PHASE_1: FAILED - Data files: 0/4 exist and valid\n  PHASE_2: FAILED - Backend components: 0/6 exist\n  PHASE_3: FAILED - Advanced features: 0/5 exist\n  PHASE_4: FAILED - LLM components: 0/4 exist, functional: False\n  PHASE_5: FAILED - Phase 5 components: 0/7 exist\n  CROSS_PHASE: PARTIAL - Cross-phase integration: 3/3 components working"
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phase 5 - RAG Chatbot Testing Interface</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1><i class="fas fa-robot"></i> Wandering Wheels India</h1>
+                <h2>Phase 5: RAG Chatbot Testing Interface</h2>
+                <div class="status-indicator">
+                    <span id="connection-status" class="status-dot offline"></span>
+                    <span id="status-text">Connecting...</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="chat-container">
+                <!-- Chat Messages -->
+                <div class="chat-messages" id="chat-messages">
+                    <div class="welcome-message">
+                        <div class="message bot-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <p>👋 Welcome to the Wandering Wheels India RAG Chatbot Testing Interface!</p>
+                                <p>I'm here to help you with travel recommendations across India. I can assist with:</p>
+                                <ul>
+                                    <li>🏝️ Destination recommendations</li>
+                                    <li>📅 Itinerary planning</li>
+                                    <li>🛡️ Safety guidelines</li>
+                                    <li>💰 Budget planning</li>
+                                </ul>
+                                <p>Try asking me something like: "What are the best destinations in India for heritage tourism?"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Area -->
+                <div class="input-area">
+                    <div class="input-container">
+                        <input type="text" id="message-input" placeholder="Ask about travel destinations, itineraries, safety, or budget..." />
+                        <button id="send-button" class="send-button">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="input-options">
+                        <button id="test-scenarios-btn" class="option-button">
+                            <i class="fas fa-flask"></i> Test Scenarios
+                        </button>
+                        <button id="clear-chat-btn" class="option-button">
+                            <i class="fas fa-trash"></i> Clear Chat
+                        </button>
+                        <button id="health-check-btn" class="option-button">
+                            <i class="fas fa-heartbeat"></i> Health Check
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- System Status -->
+                <div class="status-panel">
+                    <h3><i class="fas fa-server"></i> System Status</h3>
+                    <div id="system-status" class="status-list">
+                        <div class="status-item">
+                            <span class="status-label">RAG Pipeline:</span>
+                            <span id="rag-status" class="status-value unknown">Unknown</span>
+                        </div>
+                        <div class="status-item">
+                            <span class="status-label">LLM Service:</span>
+                            <span id="llm-status" class="status-value unknown">Unknown</span>
+                        </div>
+                        <div class="status-item">
+                            <span class="status-label">Data Integration:</span>
+                            <span id="data-status" class="status-value unknown">Unknown</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Test Scenarios -->
+                <div class="scenarios-panel">
+                    <h3><i class="fas fa-list"></i> Test Scenarios</h3>
+                    <div id="test-scenarios" class="scenarios-list">
+                        <!-- Scenarios will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Metrics -->
+                <div class="metrics-panel">
+                    <h3><i class="fas fa-chart-line"></i> Performance Metrics</h3>
+                    <div id="metrics" class="metrics-list">
+                        <div class="metric-item">
+                            <span class="metric-label">Response Time:</span>
+                            <span id="response-time" class="metric-value">--</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-label">Confidence:</span>
+                            <span id="confidence-score" class="metric-value">--</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-label">Sources Used:</span>
+                            <span id="sources-count" class="metric-value">--</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Integration Test -->
+                <div class="integration-panel">
+                    <h3><i class="fas fa-cogs"></i> Integration Test</h3>
+                    <button id="run-integration-test" class="test-button">
+                        <i class="fas fa-play"></i> Run Full Test
+                    </button>
+                    <div id="test-results" class="test-results">
+                        <!-- Test results will appear here -->
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Test Scenarios Modal -->
+    <div id="scenarios-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-flask"></i> Test Scenarios</h3>
+                <button class="close-button" onclick="closeModal('scenarios-modal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div id="scenarios-list" class="scenarios-grid">
+                    <!-- Scenarios will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay hidden">
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Processing...</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
