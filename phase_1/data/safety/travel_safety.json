@@ -1,0 +1,55 @@
+[
+  {
+    "id": "fa4a601d-3955-4b9c-bd53-62701b87fc9a",
+    "name": "General Travel Safety Tips for India",
+    "category": "general_safety",
+    "description": "Essential safety guidelines for travelers exploring different parts of India.",
+    "metadata": {
+      "applicable_regions": [
+        "all"
+      ],
+      "risk_level": "low_to_moderate",
+      "emergency_contacts": {
+        "police": "100",
+        "ambulance": "102",
+        "tourist_police": "1364"
+      },
+      "travel_insurance_required": true,
+      "vaccination_recommendations": [
+        "Hepatitis A",
+        "Typhoid",
+        "Tetanus"
+      ]
+    },
+    "content": "Always keep your valuables secure and avoid displaying expensive items. Use registered taxis or ride-sharing apps. Drink only bottled or purified water. Be cautious with street food. Keep copies of important documents. Respect local customs and dress codes. Avoid isolated areas at night. Stay updated on local news and weather conditions.",
+    "source": "Incredible India",
+    "source_url": "https://www.incredibleindia.gov.in/en/travel-safety",
+    "last_updated": "2026-02-16T20:15:20.380552"
+  },
+  {
+    "id": "5c67bc23-ceb1-41c3-835e-bb0c2934a197",
+    "name": "Himalayan Trekking Safety",
+    "category": "adventure_safety",
+    "description": "Specific safety guidelines for trekking in Himalayan regions.",
+    "metadata": {
+      "applicable_regions": [
+        "Himalayan_regions"
+      ],
+      "risk_level": "moderate_to_high",
+      "emergency_contacts": {
+        "mountain_rescue": "112",
+        "local_guides": "varies"
+      },
+      "travel_insurance_required": true,
+      "special_equipment": [
+        "trekking_boots",
+        "warm_clothing",
+        "first_aid_kit"
+      ]
+    },
+    "content": "Acclimatize properly to avoid altitude sickness. Hire experienced local guides. Check weather conditions before starting. Carry essential medications and first aid. Inform someone about your trekking route and timeline. Stay hydrated and well-nourished. Respect mountain environment and local communities.",
+    "source": "Thrillophilia",
+    "source_url": "https://www.thrillophilia.com/adventure/safety/himalayan-trekking",
+    "last_updated": "2026-02-16T20:15:20.380590"
+  }
+]

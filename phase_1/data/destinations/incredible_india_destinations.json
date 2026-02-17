@@ -1,0 +1,126 @@
+[
+  {
+    "id": "50609bba-8bfd-446a-b379-dfee6769c1db",
+    "name": "Taj Mahal, Agra",
+    "category": "historical_monument",
+    "description": "One of the Seven Wonders of the World, this ivory-white marble mausoleum was built by Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal.",
+    "metadata": {
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "coordinates": {
+        "latitude": 27.1751,
+        "longitude": 78.0421
+      },
+      "best_time_to_visit": [
+        "October",
+        "November",
+        "February",
+        "March"
+      ],
+      "activities": [
+        "sightseeing",
+        "photography",
+        "history_tour"
+      ],
+      "cost_range": {
+        "min": 50,
+        "max": 200,
+        "currency": "INR"
+      },
+      "duration": {
+        "hours": 4,
+        "days": 1
+      },
+      "difficulty": "easy",
+      "accessibility": "partially_accessible"
+    },
+    "content": "The Taj Mahal is an ivory-white marble mausoleum on the south bank of the Yamuna river in the Indian city of Agra. It was commissioned in 1632 by the Mughal emperor Shah Jahan to house the tomb of his favourite wife, Mumtaz Mahal. The Taj Mahal is widely recognized as 'the jewel of Muslim art in India' and remains one of the world's most celebrated structures.",
+    "source": "Incredible India",
+    "source_url": "https://www.incredibleindia.gov.in/en/destinations/agra/taj-mahal",
+    "last_updated": "2026-02-16T20:15:20.372137"
+  },
+  {
+    "id": "d8d33e5c-3879-4139-8e76-cc7abe5aacc6",
+    "name": "Backwaters of Kerala",
+    "category": "natural_landscape",
+    "description": "A network of interconnected canals, rivers, lakes, and inlets, a labyrinthine system formed by more than 900 km of waterways.",
+    "metadata": {
+      "state": "Kerala",
+      "region": "South India",
+      "coordinates": {
+        "latitude": 9.4983,
+        "longitude": 76.3388
+      },
+      "best_time_to_visit": [
+        "September",
+        "October",
+        "November",
+        "December",
+        "January",
+        "February"
+      ],
+      "activities": [
+        "houseboat_cruise",
+        "fishing",
+        "bird_watching",
+        "village_tour"
+      ],
+      "cost_range": {
+        "min": 5000,
+        "max": 15000,
+        "currency": "INR"
+      },
+      "duration": {
+        "hours": 48,
+        "days": 2
+      },
+      "difficulty": "easy",
+      "accessibility": "limited"
+    },
+    "content": "The Kerala backwaters are a chain of brackish lagoons and lakes lying parallel to the Arabian Sea coast of Kerala state in southern India. The network includes five large lakes linked by canals, both man-made and natural, fed by 38 rivers, and extending virtually half the length of Kerala state.",
+    "source": "Incredible India",
+    "source_url": "https://www.incredibleindia.gov.in/en/destinations/kerala/backwaters",
+    "last_updated": "2026-02-16T20:15:20.372278"
+  },
+  {
+    "id": "54d60b06-97ea-4d16-81c1-b234c58766dd",
+    "name": "Goa Beaches",
+    "category": "beach",
+    "description": "Famous for its pristine beaches, vibrant nightlife, and Portuguese heritage, Goa offers a perfect blend of relaxation and adventure.",
+    "metadata": {
+      "state": "Goa",
+      "region": "West India",
+      "coordinates": {
+        "latitude": 15.2993,
+        "longitude": 74.1237
+      },
+      "best_time_to_visit": [
+        "November",
+        "December",
+        "January",
+        "February"
+      ],
+      "activities": [
+        "beach_relaxation",
+        "water_sports",
+        "nightlife",
+        "heritage_tour"
+      ],
+      "cost_range": {
+        "min": 2000,
+        "max": 8000,
+        "currency": "INR"
+      },
+      "duration": {
+        "hours": 72,
+        "days": 3
+      },
+      "difficulty": "easy",
+      "accessibility": "mostly_accessible"
+    },
+    "content": "Goa is a state in western India with coastlines stretching along the Arabian Sea. It is known for its beaches, ranging from popular stretches at Baga and Palolem to those in laid-back fishing villages such as Agonda. It's also known for its rich heritage, particularly Portuguese-style architecture and centuries-old churches.",
+    "source": "Thrillophilia",
+    "source_url": "https://www.thrillophilia.com/countries/india/destinations/goa",
+    "last_updated": "2026-02-16T20:15:20.372417"
+  }
+]

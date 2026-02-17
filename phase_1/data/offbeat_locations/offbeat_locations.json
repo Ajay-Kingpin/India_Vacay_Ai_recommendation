@@ -1,0 +1,88 @@
+[
+  {
+    "id": "053a138e-bded-4fba-9b6e-54f707434e05",
+    "name": "Spiti Valley, Himachal Pradesh",
+    "category": "mountain_valley",
+    "description": "A cold desert mountain valley located high in the Himalayas, known for its stunning landscapes, ancient monasteries, and pristine beauty.",
+    "metadata": {
+      "state": "Himachal Pradesh",
+      "region": "North India",
+      "coordinates": {
+        "latitude": 31.9642,
+        "longitude": 78.4358
+      },
+      "best_time_to_visit": [
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "activities": [
+        "trekking",
+        "monastery_visit",
+        "photography",
+        "stargazing"
+      ],
+      "cost_range": {
+        "min": 8000,
+        "max": 20000,
+        "currency": "INR"
+      },
+      "duration": {
+        "hours": 120,
+        "days": 5
+      },
+      "difficulty": "moderate",
+      "accessibility": "limited"
+    },
+    "content": "The Spiti Valley is a cold desert mountain valley located high in the Himalaya mountains in the north-eastern part of the Indian state of Himachal Pradesh. The name 'Spiti' means 'The Middle Land', i.e. the land between Tibet and India. The local population follows Vajrayana Buddhism similar to that found in the nearby Tibet and Ladakh regions.",
+    "source": "Thrillophilia",
+    "source_url": "https://www.thrillophilia.com/destinations/spiti-valley",
+    "last_updated": "2026-02-16T20:15:20.377483"
+  },
+  {
+    "id": "70b1595a-cc67-44c6-8c09-a955d628afb1",
+    "name": "Mawlynnong Village, Meghalaya",
+    "category": "village",
+    "description": "Asia's cleanest village, known for its pristine beauty, living root bridges, and matrilineal society.",
+    "metadata": {
+      "state": "Meghalaya",
+      "region": "Northeast India",
+      "coordinates": {
+        "latitude": 25.2833,
+        "longitude": 91.85
+      },
+      "best_time_to_visit": [
+        "September",
+        "October",
+        "November",
+        "December",
+        "January",
+        "February",
+        "March",
+        "April"
+      ],
+      "activities": [
+        "village_walk",
+        "living_root_bridges",
+        "nature_tour",
+        "cultural_experience"
+      ],
+      "cost_range": {
+        "min": 1000,
+        "max": 3000,
+        "currency": "INR"
+      },
+      "duration": {
+        "hours": 8,
+        "days": 1
+      },
+      "difficulty": "easy",
+      "accessibility": "partially_accessible"
+    },
+    "content": "Mawlynnong is a village in the East Khasi Hills district of the Meghalaya state in India. It is famous for its cleanliness and nature. The village is situated around 90 km from Shillong along the India-Bangladesh border. In 2003, Mawlynnong was awarded the title of the cleanest village in Asia by Discover India magazine.",
+    "source": "Incredible India",
+    "source_url": "https://www.incredibleindia.gov.in/en/destinations/meghalaya/mawlynnong",
+    "last_updated": "2026-02-16T20:15:20.377538"
+  }
+]

@@ -1,0 +1,12 @@
+# OpenRouter API
+openai==0.28.1
+httpx==0.25.2
+
+# Core Framework
+fastapi==0.68.1
+uvicorn[standard]==0.15.0
+pydantic==1.10.13
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1

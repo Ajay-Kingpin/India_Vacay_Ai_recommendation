@@ -1,0 +1,81 @@
+[
+  {
+    "id": "84028c0d-8d37-41b2-8266-5e4647c3fb2f",
+    "name": "Budget Travel Guide for India",
+    "category": "budget_planning",
+    "description": "Comprehensive guide for budget-conscious travelers exploring India.",
+    "metadata": {
+      "daily_budget_ranges": {
+        "backpacker": {
+          "min": 800,
+          "max": 1500,
+          "currency": "INR"
+        },
+        "mid_range": {
+          "min": 2000,
+          "max": 4000,
+          "currency": "INR"
+        },
+        "comfort": {
+          "min": 5000,
+          "max": 10000,
+          "currency": "INR"
+        }
+      },
+      "cost_breakdown": {
+        "accommodation": 30,
+        "food": 25,
+        "transportation": 20,
+        "activities": 15,
+        "miscellaneous": 10
+      },
+      "money_saving_tips": [
+        "use_public_transport",
+        "eat_local",
+        "stay_hostels",
+        "bargain_markets"
+      ]
+    },
+    "content": "India offers excellent value for budget travelers. Stay in budget hotels or hostels (₹300-800/night). Eat at local restaurants and street food stalls (₹100-300/meal). Use trains and buses for transportation. Book activities directly. Shop at local markets. Travel during off-season for better deals. Consider group tours for cost sharing.",
+    "source": "Thrillophilia",
+    "source_url": "https://www.thrillophilia.com/travel-guides/budget-india",
+    "last_updated": "2026-02-16T20:15:20.382754"
+  },
+  {
+    "id": "b1e89184-5967-4cda-a851-279be930d9b5",
+    "name": "Luxury Travel Costs in India",
+    "category": "luxury_budget",
+    "description": "Budget planning for luxury travel experiences in India.",
+    "metadata": {
+      "daily_budget_ranges": {
+        "luxury": {
+          "min": 15000,
+          "max": 50000,
+          "currency": "INR"
+        },
+        "ultra_luxury": {
+          "min": 50000,
+          "max": 100000,
+          "currency": "INR"
+        }
+      },
+      "cost_breakdown": {
+        "accommodation": 45,
+        "dining": 25,
+        "transportation": 15,
+        "activities": 10,
+        "miscellaneous": 5
+      },
+      "premium_experiences": [
+        "heritage_hotels",
+        "private_guides",
+        "luxury_trains",
+        "spa_treatments"
+      ]
+    },
+    "content": "Experience India in luxury with heritage hotels (₹8000-25000/night), fine dining restaurants (₹2000-5000/meal), private transportation, exclusive tours, and premium experiences like palace stays and luxury train journeys. Best value during shoulder seasons. Consider luxury tour operators for seamless experiences.",
+    "source": "Incredible India",
+    "source_url": "https://www.incredibleindia.gov.in/en/luxury-travel",
+    "last_updated": "2026-02-16T20:15:20.382783"
+  }
+]

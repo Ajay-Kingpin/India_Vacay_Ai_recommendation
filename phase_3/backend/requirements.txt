@@ -1,0 +1,65 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Advanced NLP & ML
+torch==2.1.1
+transformers==4.36.0
+sentence-transformers==2.2.2
+accelerate==0.25.0
+bitsandbytes==0.41.3
+peft==0.7.1
+trl==0.7.10
+
+# Speech Processing
+speechrecognition==3.10.0
+pyttsx3==2.90
+pyaudio==0.2.11
+webrtcvad==2.0.10
+
+# Multi-language
+indic-nlp-library==0.94
+googletrans==4.0.0rc1
+langdetect==1.0.9
+
+# Real-time Data
+redis==5.0.1
+websocket-client==1.6.4
+aiofiles==23.2.1
+celery==5.3.4
+
+# Cloud & Deployment
+boto3==1.34.0
+kubernetes==28.1.0
+prometheus-client==0.19.0
+gunicorn==21.2.0
+
+# Vector Database & Search
+faiss-cpu==1.7.4
+elasticsearch==8.11.0
+pinecone-client==2.2.4
+
+# Data Processing
+pandas==2.1.4
+numpy==1.24.3
+scikit-learn==1.3.2
+nltk==3.8.1
+spacy==3.7.2
+
+# Monitoring & Logging
+loguru==0.7.2
+sentry-sdk[fastapi]==1.38.0
+opentelemetry-api==1.21.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+pytest-cov==4.1.0
+
+# Development
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1

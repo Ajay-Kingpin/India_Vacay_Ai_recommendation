@@ -1,0 +1,81 @@
+[
+  {
+    "id": "0b852bbd-4295-4324-95b5-8b5d86088a9c",
+    "name": "Golden Triangle Tour - 5 Days",
+    "category": "cultural_heritage",
+    "description": "A classic circuit covering Delhi, Agra, and Jaipur, showcasing India's rich cultural heritage and architectural marvels.",
+    "metadata": {
+      "duration_days": 5,
+      "difficulty": "easy",
+      "transportation": [
+        "car",
+        "train"
+      ],
+      "accommodation_types": [
+        "hotel",
+        "heritage_hotel"
+      ],
+      "total_cost_estimate": {
+        "min": 15000,
+        "max": 30000,
+        "currency": "INR"
+      },
+      "best_season": [
+        "October",
+        "November",
+        "December",
+        "January",
+        "February",
+        "March"
+      ],
+      "group_size": {
+        "min": 1,
+        "max": 8
+      }
+    },
+    "content": "Day 1: Arrive in Delhi, visit Red Fort and India Gate. Day 2: Explore Qutub Minar and Lotus Temple. Day 3: Travel to Agra, visit Taj Mahal and Agra Fort. Day 4: Drive to Jaipur, visit Hawa Mahal and City Palace. Day 5: Explore Amber Fort and depart from Jaipur.",
+    "source": "Thrillophilia",
+    "source_url": "https://www.thrillophilia.com/tours/golden-triangle-tour",
+    "last_updated": "2026-02-16T20:15:20.378926"
+  },
+  {
+    "id": "00ffc0db-506e-4b76-a3b3-f754fac4e907",
+    "name": "Kerala Backwaters & Hill Stations - 7 Days",
+    "category": "nature_relaxation",
+    "description": "A perfect blend of backwater cruise in Alleppey and hill station exploration in Munnar and Thekkady.",
+    "metadata": {
+      "duration_days": 7,
+      "difficulty": "easy",
+      "transportation": [
+        "car",
+        "houseboat"
+      ],
+      "accommodation_types": [
+        "houseboat",
+        "resort",
+        "homestay"
+      ],
+      "total_cost_estimate": {
+        "min": 25000,
+        "max": 45000,
+        "currency": "INR"
+      },
+      "best_season": [
+        "September",
+        "October",
+        "November",
+        "December",
+        "January",
+        "February"
+      ],
+      "group_size": {
+        "min": 2,
+        "max": 6
+      }
+    },
+    "content": "Day 1-2: Houseboat cruise in Alleppey backwaters. Day 3-4: Travel to Munnar, explore tea gardens and Mattupetty Dam. Day 5-6: Visit Thekkady for wildlife sanctuary and spice plantations. Day 7: Return to Kochi for departure.",
+    "source": "Incredible India",
+    "source_url": "https://www.incredibleindia.gov.in/en/itineraries/kerala-backwaters-hill-stations",
+    "last_updated": "2026-02-16T20:15:20.378969"
+  }
+]
